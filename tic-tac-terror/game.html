@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="onepiece">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Terror — Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Creepster&family=Cinzel+Decorative:wght@700;900&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="bg-particles" id="bgParticles"></div>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+    <span class="toggle-icon op-icon">🏴‍☠️</span>
+    <span class="toggle-icon re-icon">☣️</span>
+  </button>
+
+  <!-- Back button -->
+  <a href="index.html" class="back-btn">← Home</a>
+
+  <main class="game-wrapper">
+
+    <!-- Header -->
+    <header class="game-header">
+      <h1 class="game-title-sm">Tic-Tac-Terror</h1>
+      <div class="turn-indicator" id="turnIndicator">
+        <span class="turn-label">Current Turn:</span>
+        <span class="turn-player" id="turnPlayer">X</span>
+      </div>
+    </header>
+
+    <!-- Mode Selector -->
+    <div class="mode-selector">
+      <button class="mode-btn active" id="pvpBtn" data-mode="pvp">
+        <span>⚔️ PvP</span>
+      </button>
+      <button class="mode-btn" id="aiBtn" data-mode="ai">
+        <span>🤖 vs AI</span>
+      </button>
+    </div>
+
+    <!-- Scoreboard -->
+    <div class="scoreboard">
+      <div class="score-card" id="scoreX">
+        <div class="score-symbol x-symbol">
+          <span class="op-text">⚓</span>
+          <span class="re-text">🧟</span>
+        </div>
+        <div class="score-label">Player X</div>
+        <div class="score-value" id="scoreXVal">0</div>
+      </div>
+      <div class="score-card draw-card" id="scoreDraw">
+        <div class="score-symbol">🤝</div>
+        <div class="score-label">Draws</div>
+        <div class="score-value" id="scoreDrawVal">0</div>
+      </div>
+      <div class="score-card" id="scoreO">
+        <div class="score-symbol o-symbol">
+          <span class="op-text">🌊</span>
+          <span class="re-text">🔫</span>
+        </div>
+        <div class="score-label">Player O</div>
+        <div class="score-value" id="scoreOVal">0</div>
+      </div>
+    </div>
+
+    <!-- Game Board -->
+    <div class="board-container">
+      <div class="board" id="board">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+      </div>
+      <!-- Win line overlay -->
+      <svg class="win-line-svg" id="winLineSvg" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <line id="winLine" x1="0" y1="0" x2="0" y2="0" stroke-width="6" stroke-linecap="round" />
+      </svg>
+    </div>
+
+    <!-- Result Banner -->
+    <div class="result-banner" id="resultBanner">
+      <div class="result-emoji" id="resultEmoji"></div>
+      <div class="result-text" id="resultText"></div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-btns">
+      <button class="btn btn-primary sm" id="restartBtn">🔄 Restart Match</button>
+      <button class="btn btn-secondary sm" id="resetScoreBtn">♻️ Reset Scores</button>
+    </div>
+
+  </main>
+
+  <!-- Symbols key -->
+  <div class="symbols-key">
+    <span class="key-item">
+      <strong class="x-color op-text">X = ⚓ Marine</strong>
+      <strong class="x-color re-text">X = 🧟 Zombie</strong>
+    </span>
+    <span class="key-sep">|</span>
+    <span class="key-item">
+      <strong class="o-color op-text">O = 🌊 Straw Hat</strong>
+      <strong class="o-color re-text">O = 🔫 Gun</strong>
+    </span>
+  </div>
+
+  <script src="js/theme.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

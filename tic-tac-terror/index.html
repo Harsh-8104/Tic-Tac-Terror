@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="onepiece">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Terror</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Creepster&family=Cinzel+Decorative:wght@700;900&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Animated background particles -->
+  <div class="bg-particles" id="bgParticles"></div>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" title="Toggle Theme" aria-label="Toggle Theme">
+    <span class="toggle-icon op-icon">🏴‍☠️</span>
+    <span class="toggle-icon re-icon">☣️</span>
+  </button>
+
+  <!-- Main Home Content -->
+  <main class="home-wrapper">
+
+    <!-- Animated Logo -->
+    <div class="logo-container" id="logoContainer">
+      <img src="assets/images/logo.png" alt="Tic-Tac-Terror Logo" class="logo-img" id="mainLogo" />
+    </div>
+
+    <!-- Title -->
+    <div class="title-block">
+      <h1 class="game-title">Tic-Tac-Terror</h1>
+      <p class="game-subtitle op-text">The Grand Line of Strategy</p>
+      <p class="game-subtitle re-text">Survive. Or Die Trying.</p>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <nav class="home-nav">
+      <a href="game.html" class="btn btn-primary">
+        <span class="btn-icon">⚔️</span>
+        <span>Start Game</span>
+      </a>
+      <a href="about.html" class="btn btn-secondary">
+        <span class="btn-icon">📜</span>
+        <span>About</span>
+      </a>
+    </nav>
+
+    <!-- Flavor text -->
+    <p class="home-flavor op-text">Choose your side — Marine or Pirate</p>
+    <p class="home-flavor re-text">X marks the zombie. O marks the gun.</p>
+
+  </main>
+
+  <!-- Floating decorations -->
+  <div class="deco deco-1 op-deco">🏴‍☠️</div>
+  <div class="deco deco-2 op-deco">⚓</div>
+  <div class="deco deco-3 re-deco">🩸</div>
+  <div class="deco deco-4 re-deco">☣️</div>
+
+  <script src="js/theme.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

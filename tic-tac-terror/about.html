@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="onepiece">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Terror — About</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Creepster&family=Cinzel+Decorative:wght@700;900&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="bg-particles" id="bgParticles"></div>
+
+  <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+    <span class="toggle-icon op-icon">🏴‍☠️</span>
+    <span class="toggle-icon re-icon">☣️</span>
+  </button>
+
+  <a href="index.html" class="back-btn">← Home</a>
+
+  <main class="about-wrapper">
+
+    <header class="about-header">
+      <h1 class="game-title">About the Game</h1>
+      <div class="about-divider"></div>
+    </header>
+
+    <section class="about-section">
+      <h2 class="section-title">⚔️ The Concept</h2>
+      <p>Tic-Tac-Terror is not your grandfather's noughts-and-crosses. It is a battle of wills — a confrontation between
+        the chaotic freedom of the Grand Line and the relentless horror of a zombie outbreak.
+        Simple rules. Thematic fury. Every move counts.</p>
+    </section>
+
+    <section class="about-section">
+      <h2 class="section-title">🏴‍☠️ One Piece Mode (Light)</h2>
+      <p>Inspired by Eiichiro Oda's legendary manga and anime series. The ocean breathes gold and blue.
+        X wields the anchor of the Marines. O flies the flag of the Straw Hat crew.
+        Will justice prevail, or will freedom sail beyond the horizon?</p>
+      <div class="theme-palette op-palette">
+        <span class="swatch" style="background:#0a1628"></span>
+        <span class="swatch" style="background:#1e4d8c"></span>
+        <span class="swatch" style="background:#ffd700"></span>
+        <span class="swatch" style="background:#e8c97a"></span>
+        <span class="swatch" style="background:#f0f4ff"></span>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2 class="section-title">☣️ Resident Evil Mode (Dark)</h2>
+      <p>The city has fallen. The T-Virus spreads. In this mode, Umbrella's shadow drapes the board in blood-red darkness.
+        X is the zombie — gnashing, lurching, unstoppable. O is the last gun you'll ever need.
+        Shoot straight. Survive the night.</p>
+      <div class="theme-palette re-palette">
+        <span class="swatch" style="background:#0a0000"></span>
+        <span class="swatch" style="background:#1a0000"></span>
+        <span class="swatch" style="background:#8b0000"></span>
+        <span class="swatch" style="background:#cc0000"></span>
+        <span class="swatch" style="background:#ff4444"></span>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2 class="section-title">🎮 How to Play</h2>
+      <ul class="about-list">
+        <li>Choose <strong>PvP</strong> to battle a friend on the same device.</li>
+        <li>Choose <strong>vs AI</strong> to face a smart medium-difficulty opponent.</li>
+        <li>Click a cell to place your symbol. First to align 3 in a row wins.</li>
+        <li>Toggle the theme anytime using the 🏴‍☠️/☣️ button.</li>
+        <li>Scores persist across matches in the same session.</li>
+      </ul>
+    </section>
+
+    <section class="about-section">
+      <h2 class="section-title">🛠️ Technologies Used</h2>
+      <div class="tech-grid">
+        <div class="tech-card">
+          <span class="tech-icon">📄</span>
+          <span>HTML5</span>
+        </div>
+        <div class="tech-card">
+          <span class="tech-icon">🎨</span>
+          <span>CSS3</span>
+        </div>
+        <div class="tech-card">
+          <span class="tech-icon">⚡</span>
+          <span>Vanilla JS</span>
+        </div>
+        <div class="tech-card">
+          <span class="tech-icon">🔊</span>
+          <span>Web Audio API</span>
+        </div>
+        <div class="tech-card">
+          <span class="tech-icon">💾</span>
+          <span>LocalStorage</span>
+        </div>
+        <div class="tech-card">
+          <span class="tech-icon">🤖</span>
+          <span>Heuristic AI</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section dev-section">
+      <h2 class="section-title">👨‍💻 Developer</h2>
+      <div class="dev-card">
+        <div class="dev-avatar">💀</div>
+        <div class="dev-info">
+          <h3>Tic-Tac-Terror</h3>
+          <p>Built with passion, pixels, and a love for thematic chaos. This project exists at the intersection of anime aesthetics and survival horror — two genres that share more than you'd expect.</p>
+          <p class="dev-tag">Harsh — Full Stack Developer</p>
+          <a href="mailto:harsh.chauhan8104@gmail.com" class="contact-link">
+             📧 harsh.chauhan8104@gmail.com
+      </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="about-footer">
+      <a href="game.html" class="btn btn-primary">Start Playing →</a>
+    </div>
+
+  </main>
+
+  <script src="js/theme.js"></script>
+  <script>
+    // Spawn particles on about page too
+    const bp = document.getElementById('bgParticles');
+    for (let i = 0; i < 30; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      p.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*8}s;animation-duration:${6+Math.random()*6}s;width:${3+Math.random()*4}px;height:${3+Math.random()*4}px;`;
+      bp.appendChild(p);
+    }
+  </script>
+</body>
+</html>
